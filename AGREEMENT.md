@@ -220,7 +220,18 @@ Why: reality offers many ways to convey meaning, values and sentiment, and this 
     - what the repo's CI and PR template check.
   - A repo's docs often don't say. In one repo, the contributing docs had no naming rule, yet 104 of the 106 `get…`/`to…` helpers in its `utils/` started with `get`.
   - The `repo-scout` skill (`skills/repo-scout/SKILL.md`) runs this survey: its Sonnet agent, `repo-scout`, writes a short conventions brief before the first change in a repo or area new to the thread.
-  - Why: a review once asked for our two `to…` helpers, the only two in that `utils/`, to be renamed `get…`. One search before naming would have caught it, as an earlier look at the PR template and CI would have caught its up-to-date check and its package with no `test` script.
+  - Whenever your addition is larger than the neighbour you'd copy, in a familiar repo as much as a new one, ask whether its shape fits. The neighbours show how the repo does something at the size they are, which isn't always how it should be done at a larger size:
+
+    | Ask | What it catches |
+    | --- | --- |
+    | Is what I'm adding the same kind and size as the neighbour? | a pattern that suits a few lines, copied for a hundred |
+    | How does the repo handle the larger version, one level wider? | a convention one folder away, such as logic kept in modules rather than inline in configuration |
+    | How will this be tested and read in a year? | workarounds that show a pattern is already strained, such as tests that extract code from a configuration file to run it |
+
+    A picture from the game Factorio: you see a neighbouring assembler fed by two inserters from a chest, and feed yours the same way. But yours needs ten inputs, and the chest only worked because the neighbour needed two. The factory's real convention for that size, a main bus of belts, ran a few chunks over.
+  - Why:
+    - a review once asked for our two `to…` helpers, the only two in that `utils/`, to be renamed `get…`. One search before naming would have caught it, as an earlier look at the PR template and CI would have caught its up-to-date check and its package with no `test` script;
+    - an agent added about ninety lines of script inline in a CI workflow, matching the one neighbour that did the same job inline. Moving the script into a module made it typed, linted and testable by import, and the person found the result much tidier. The repo already kept larger logic outside its workflows, one folder away, and its tests worked around the inline neighbour. A neighbour that grew one sensible edit at a time carries that drift into whatever copies it.
 - **Test a wrapped library for real.**
   - Wherever we wrap a third-party library, keep a few tests that run the real library against a fake at its outer edge: for an AWS SDK client, run the real library with only the client faked (`aws-sdk-client-mock`), not the library mocked out.
   - Mocks prove our logic; only the real thing proves our assumptions about it.
