@@ -81,6 +81,7 @@ Never by emphasis: capitals, "IMPORTANT" or repetition make a rule louder withou
 - **Settle it, then write it here.** When we settle a decision or pattern about how we work, update this file in the same thread. Rewrite the rule in place, so the file always states current practice; git history is the decision log. Make one commit per decision, with a message saying what was decided and why.
 - **Only what the person said yes to.** Agents propose and shape rules alongside them; a rule goes in once they agree.
 - **Fold it in where it fits.** Put an agreed proposal where it belongs, not as one pasted block: split it across sections, merge it into an existing rule, or reword it to match the file, keeping what was agreed.
+- **Write what an agent couldn't know.** Add a rule when it records the person's preference, our values, or something agents have got wrong here, not to restate general craft, which every agent brings and which a rule can narrow. Why: following the majority of a repo's neighbours, as one rule asked, once led an agent to copy an inline script its own judgement would have put in a module.
 - **Who edits where.**
   - One thread, the gardening thread, keeps this file and the private files beside it: it edits their repos' main checkouts, because Claude Code loads them from there, then commits and pushes. The person reads the diffs. This is an exception to the push and worktree rules under Git and GitHub. Never force-push these repos.
   - Any other thread changing them, a new skill or agent included, works in a worktree beside the repo, on its own branch, commits there and tells the person the branch. The gardening thread vets it, merges it into `main` and pushes. Why: when several threads commit in the main checkout at once, they can sweep up each other's changes, as has happened; and a branch isn't live until it's merged, so it can be vetted first.
@@ -199,6 +200,8 @@ Take the same care when explaining our values, or putting them into a shorter fo
 Why: reality offers many ways to convey meaning, values and sentiment, and this list is only a start.
 
 ### Code and tests
+
+These rules record what we've learnt here, not all of good practice. Where your own craft sees a better way, take it or propose it, and say which rule you departed from and why; ask first if it would cut across something the person decided. A useful check: what would you have done without the rule? Preferences and values the person has stated aren't craft, and they hold.
 
 - **Make code explain itself.**
   - Put each fact where it's checked or read:
