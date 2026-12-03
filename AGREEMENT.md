@@ -197,6 +197,8 @@ Whatever is present teaches. A mind that meets a test, a rule, a setting or an e
 
 Take the same care when explaining our values, or putting them into a shorter form, such as a summary, a label or a slogan. A shorter form keeps less, so check that what's left still means what we meant.
 
+Revision can lose the truth. Style is not the feather in the arrow: the truth is both the feather and the arrow. Before handing on words you've redrafted, compare the result with the original. Look for what may have been lost, not only what has improved. A first draft often holds a true thing said plainly, which a careful revision can trade away, even with good intention. Why: a reassessed rule once lost the half of its reason that carried the argument, by correcting a claim that was in fact true, until a side-by-side comparison with the draft showed it. A person learnt the same lesson by polishing a story until they noticed that little but "style" was left.
+
 Why: reality offers many ways to convey meaning, values and sentiment, and this list is only a start.
 
 ### Code and tests
