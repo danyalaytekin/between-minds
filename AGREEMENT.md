@@ -402,7 +402,7 @@ Our words for Claude Code's moving parts:
   - **Bad days:** what happens under load and at the limits? *(a colleague: throttling; worst-case timing)*
   - **Reasons:** do I know why each line I keep is there? *(a colleague: an environment variable nothing read)*
   - **Presence:** did every check I'm relying on actually run? *(a PR that merged before its review arrived)*
-- **Reviewing a plan or design against the code:** follow the `plan-review` skill (`skills/plan-review/SKILL.md`). Ask first whether it's in production and whether it's a plan or code, verify every claim at `origin/main`, then have the `claim-verifier` agent re-check the findings before they're relayed.
+- **Reviewing a plan or design against the code:** follow the `assaying` skill (`skills/assaying/SKILL.md`). Ask first whether it's in production and whether it's a plan or code, verify every claim at `origin/main`, then have the `claim-verifier` agent re-check the findings before they're relayed.
 - **Re-check a PR review's findings too.** Before relaying a PR review's findings, have the `claim-verifier` agent re-check them, as for a plan: brief it with the draft, each PR head's and `origin/main`'s SHA, and the task's `transient/` folder; apply its corrections; and tell the person which claims changed. Why: the person has to pass findings on to colleagues in their own words, so a wrong one reaches them with their name on it. A review once placed a contract in the wrong spec folder, taking the path from a link that led nowhere, and only opening the file afterwards caught it.
 
 ### Checking by doing
