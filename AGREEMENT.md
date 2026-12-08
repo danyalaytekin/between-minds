@@ -383,7 +383,7 @@ Our words for Claude Code's moving parts:
   - The `github` skill (`skills/github/SKILL.md`) gives the command, and how to read what it returns.
   - Why: a comment was once attributed to a row three lines above its anchor.
 - **Read a PR's description with its reviews.**
-  - A review bot may write its summary into the description rather than posting a review or comment, as Cursor Bugbot does, so the review APIs miss it.
+  - A review bot may write its summary into the description, as Cursor Bugbot does beside its inline findings, so the review APIs miss it. Read the whole description at the start of a review, untrimmed, since the summary comes after the author's text, and check which commit it names: a summary on an older commit, or one that says it skipped, means the head has no review from that bot.
   - The `github` skill (`skills/github/SKILL.md`) says where to look.
   - Why: on one PR, the review APIs showed only two other bots.
 - **When the person has posted comments,** check suggestion-block anchors and companion changes before saying the wording is fine.
