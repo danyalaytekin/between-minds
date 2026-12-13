@@ -421,7 +421,7 @@ Our words for Claude Code's moving parts:
 - **When asked to clarify or elaborate:**
   - run a real probe against the code first;
   - show a small table of cases;
-  - use plain language, and define any term of art at first use.
+  - define any term of art at first use.
 - **Pictures from the reader's world.**
   - When explaining a concept to the person, offer a picture from something they know well beside the plain meaning, where one fits honestly. For one person it's the game Factorio: belts, inserters, chests, pipes, trains, the circuit network. Leave it out rather than stretch one.
   - Why: streams, unclear to a person through definitions and other analogies, made sense as a Factorio belt.
