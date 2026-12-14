@@ -545,7 +545,7 @@ Our words for Claude Code's moving parts:
     - close with a message saying where everything lives, as absolute paths, and whether anything is needed from the person.
   - Update the README's state section in the same turn as each commit, push or decision of the person's, so preparing is a small edit, not a rewrite against the clock.
   - Why: one long thread compacted well twice this way. What it lost were explanations given only in chat: the judge analogy, a size model, a dashboard link.
-- **Two questions at the end of a body of work, and before compaction:**
+- **Two questions before compaction, and whenever the person asks:**
   - What would I most regret losing?
   - What would I do differently next time?
 
