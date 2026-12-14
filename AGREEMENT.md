@@ -536,7 +536,7 @@ Our words for Claude Code's moving parts:
   - Set the timeout shorter than what the run depends on, such as its credentials' lifetime, and make running out of time show as a failure.
   - Why: a CI review bot waited on permission prompts (a read of `example.env`, a path outside the checkout) until GitHub killed the job at six hours, four times in three months. A killed job shows as cancelled, not failed, so nobody noticed, and its cloud role had expired after 30 minutes anyway.
 - **Preparing for compaction.**
-  - Prepare when the person asks, or when a hook reports that the context is filling. The hook reads the latest turn's usage from the thread's transcript and speaks at 85% of the window and again at 90%, so that no mind has to watch the figure. Where no hook runs, read that figure yourself, and prepare at about 85%.
+  - Prepare when the person asks, or when a hook reports that the context is filling. The hook reads the latest turn's usage from the thread's transcript and speaks at 85% of the window and again at 90%, so that no mind has to watch the figure.
   - First, answer every open question in their last message, since a half-answer across a compaction is the hardest thing to resume. Then:
     - rewrite the task README's dated "State of play" section in place: what exists, what's pushed, what's decided, what's pending and who owns it, with a one-line follow-up for each open item;
     - answer the end-of-work questions below in a new entry, leaving earlier entries as they are, and file anything explained only in chat that someone may ask about again: for the person in their tips file or a Desktop file, for agents in the README;
