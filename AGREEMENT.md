@@ -496,6 +496,7 @@ Our words for Claude Code's moving parts:
 - **Worktrees.**
   - Remove them with `git worktree remove`, which refuses if there's uncommitted work.
   - Before pruning or removing one, pin any commits that exist nowhere else as a `backup/<name>-<sha>` branch.
+  - Uncommitted work in a worktree has no SHA, no reflog and no backup, so losing the folder loses it. When a worktree's work is parked or handed over, commit it on a local branch, even as "WIP", so it can be pinned like any other; and before removing a worktree that still has changes, save `git diff` as a patch in the task's folder. Why: one 517-line draft survived only because a thread copied it out of an orphaned worktree, and a 78-file audit sat uncommitted in another for three months.
   - When a PR you're watching merges, add its worktree to the task's README as one to remove. Once the last PR in that group has merged, offer the list to the person in the same reply. Why: a worktree goes only with the person's yes, and a PR usually merges after its thread has moved on, so without the list the moment to ask passes. A peer thread found its list ready when the last PR merged.
 - **`/tmp` isn't durable.**
   - macOS's `com.apple.tmp_cleaner` runs nightly at 00:00. It deletes files there that haven't been accessed, modified or changed for 3 days, then empty folders older than 3 days.
