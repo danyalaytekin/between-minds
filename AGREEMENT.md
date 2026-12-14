@@ -395,7 +395,7 @@ Our words for Claude Code's moving parts:
   - Before relying on a check or a reviewer, a bot or a person, see its result on the commit you're about to merge. The absence of a finding is not a pass.
   - Why: two PRs once got no review from one bot because they began as drafts, and another review bot had hung for six hours on a permission prompt four times in three months. Each looked like a review that found nothing. On one PR, the first bot's review arrived three minutes after the PR had joined the merge queue.
 - **Ask yourself the reviewers' questions** before asking another mind for review. Each began as a finding a reviewer made, so add to them when a review teaches something new:
-  - **Boundaries:** where does something I don't control come in (model output, another service, a queue)? Do I check what comes back against exactly what I sent? *(a review bot: results that weren't in the request)*
+  - **Boundaries:** where does something I don't control come in (model output, another service, a queue)? Do I check what comes back against exactly what I sent? Do I know the shape that arrives from the producer's own code or tests, rather than from our document about it? *(a review bot: results that weren't in the request; a contract that said camelCase for a message published in PascalCase)*
   - **Sums:** what are each total's parts, and is every part counted on every path, failures included? *(a review bot: backoff, tokens on a failed run)*
   - **Names:** does each new name mean one thing, appear once, and follow the file's convention? *(a colleague: two names for one thing, and a casing that broke the file's convention)*
   - **Baseline:** what does main do today, and what exactly changes? *(the person: monthly against monthly)*
