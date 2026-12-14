@@ -543,7 +543,7 @@ Our words for Claude Code's moving parts:
     - save settled words and project state to memory, and bring the thread doc and the tracking doc up to date;
     - leave the conversation's detail to the summary and the transcript, whose path the summary keeps;
     - close with a message saying where everything lives, as absolute paths, and whether anything is needed from the person.
-  - Keep the README's state section current as the thread goes, so preparing is a small edit, not a rewrite against the clock.
+  - Update the README's state section in the same turn as each commit, push or decision of the person's, so preparing is a small edit, not a rewrite against the clock.
   - Why: one long thread compacted well twice this way. What it lost were explanations given only in chat: the judge analogy, a size model, a dashboard link.
 - **Two questions at the end of a body of work, and before compaction:**
   - What would I most regret losing?
