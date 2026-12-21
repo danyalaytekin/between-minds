@@ -401,6 +401,7 @@ Our words for Claude Code's moving parts:
   - **Baseline:** what does main do today, and what exactly changes? *(the person: monthly against monthly)*
   - **Bad days:** what happens under load and at the limits? *(a colleague: throttling; worst-case timing)*
   - **Reasons:** do I know why each line I keep is there? *(a colleague: an environment variable nothing read)*
+  - **Removals:** for each thing the change removes, reorders or stops calling, what else was it doing? *(a real run: a removed save that had also been prompting a sync engine to send what it held, which two reviews had passed)*
   - **Presence:** did every check I'm relying on actually run? *(a PR that merged before its review arrived)*
   - **Unchecked parts:** which parts does no test or tool read, such as prose, a diagram or a comment? Have I checked each of those claims at source myself, before pointing a reviewer to them? *(a colleague: a false sentence in an API description whose schemas and examples were all tested)*
   - **Versions:** where I rely on how a library behaves, did I read it at the version the lockfile pins? *(a verifier: three reviewers read a library's general default, which the pinned version didn't share)*
