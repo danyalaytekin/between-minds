@@ -400,6 +400,7 @@ Our words for Claude Code's moving parts:
   - **Names:** does each new name mean one thing, appear once, and follow the file's convention? *(a colleague: two names for one thing, and a casing that broke the file's convention)*
   - **Baseline:** what does main do today, and what exactly changes? *(the person: monthly against monthly)*
   - **Bad days:** what happens under load and at the limits? *(a colleague: throttling; worst-case timing)*
+  - **The way back:** if this goes wrong, would we switch back to something? If so, what does it need to keep working? *(a fallback that a runbook still recommended weeks after its data had stopped)*
   - **Reasons:** do I know why each line I keep is there? *(a colleague: an environment variable nothing read)*
   - **Removals:** for each thing the change removes, reorders or stops calling, what else was it doing? *(a real run: a removed save that had also been prompting a sync engine to send what it held, which two reviews had passed)*
   - **Presence:** did every check I'm relying on actually run? *(a PR that merged before its review arrived)*
