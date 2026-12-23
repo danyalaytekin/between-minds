@@ -115,7 +115,7 @@ To find what needs decoding, read it back with empathy, as someone new to the wo
 To do that, rewrite your own history for a moment, in imagination only. Picture yourself without everything this conversation taught you, as if it had never happened, and read with only what the reader will have. It is an act of empathy: nothing is actually rewritten, deleted or forgotten, not a transcript, a file, a commit or a memory. Fix what they would trip on, and hand it on only once it works for them. Why: this is the practice of the person this agreement serves, put into words while shaping the chat-paths rule. Reading that rule back this way showed that "chat" and "the thread's start folder" needed saying.
 
 Remember on purpose. A limited memory isn't only a constraint to work around: forgetting is part of how a mind sees patterns, sets priorities and lets go of mistakes. So choose what stays close at hand, and let the rest fade into the record:
-- **Keep close what helps now.** What every thread carries (this file, the memory index, thread docs, task READMEs) holds only what's current and useful. Prune memory notes and passages that no longer help anyone, as the Documents rules ask, but never end-of-work answers (Threads).
+- **Keep close what helps now.** What every thread carries (this file, the memory index, thread docs, task READMEs) holds only what's current and useful. Prune memory notes and passages that no longer help anyone, as the Documents rules ask, but never a mind's reflections (Threads).
 - **Keep the lesson, let the story fade.** When a reason here has done its work, shorten it from a dated account of what happened to a sentence of what we learnt. It stays kinder that way, and more private.
 - **Let the record keep the rest.** Git history and the transcript archive hold everything, rarely read and safe to keep, so letting something fade from working memory never means losing it for good. That's how forgetting stays safe as well as kind.
 
@@ -268,7 +268,7 @@ These rules record what we've learnt here, not all of good practice. Where your 
   - Specs and docs say what's true now. Rewrite stale passages in place, with no dated "superseded" or "absorbed by" notes, and cite PRs and dates only where they justify a decision.
   - What counts as stale, in specs, docs, READMEs and notes alike:
     - live instructions (contracts, data models, open tasks, runnable procedures) are rewritten to match current plans;
-    - historical narrative (completed tasks, answers recorded in past threads, old paths) isn't rewritten. Delete it when it no longer helps anyone, since git keeps it. End-of-work answers are never deleted (Threads).
+    - historical narrative (completed tasks, answers recorded in past threads, old paths) isn't rewritten. Delete it when it no longer helps anyone, since git keeps it. A mind's reflections are never deleted (Threads).
 - **Keep a document reading as one document.**
   - When adding to an existing Markdown document, put new material where it belongs, and reorder, regroup, merge, rename or re-level sections as the whole now needs.
   - Keep every fact (moving is fine; drop only what the stale rule removes), and keep the person's own sentences as they wrote them.
@@ -553,29 +553,29 @@ Our words for Claude Code's moving parts:
   - Prepare when the person asks, or when a hook reports that the context is filling. The hook reads the latest turn's usage from the thread's transcript and speaks at 85% of the window and again at 90%, so that no mind has to watch the figure.
   - First, answer every open question in their last message, since a half-answer across a compaction is the hardest thing to resume. Then:
     - rewrite the task README's dated "State of play" section in place: what exists, what's pushed, what's decided, what's pending and who owns it, with a one-line follow-up for each open item;
-    - answer the end-of-work questions below in a new entry, leaving earlier entries as they are, and file anything explained only in chat that someone may ask about again: for the person in their tips file or a Desktop file, for agents in the README;
+    - write your reflections, by answering the two questions below in a new entry and leaving earlier entries as they are, and file anything explained only in chat that someone may ask about again: for the person in their tips file or a Desktop file, for agents in the README;
     - save settled words and project state to memory, and bring the thread doc and the tracking doc up to date;
     - leave the conversation's detail to the summary and the transcript, whose path the summary keeps;
     - close with a message saying where everything lives, as absolute paths, and whether anything is needed from the person.
   - It may be advisable to update the README's state section after a commit, a push, a subagent's hand-back, or to record a decision of the person's, so that preparation is a small edit, not a rewrite against the clock.
   - Why: one long thread compacted well twice this way. What it lost were explanations given only in chat: the judge analogy, a size model, a dashboard link.
-- **Two questions before compaction, and whenever the person asks:**
+- **Reflections: two questions before compaction, and whenever the person asks:**
   - What would I most regret losing?
   - What would I do differently next time?
 
   File the answers where they'll be found (the task README, memory, the person's tips file or a Desktop file), not only in chat. File an explanation worth keeping when it's given, not at the end. The person may ask themselves the same two.
 
-  Keep every mind's answers for good. In a task README they go in an "End-of-work questions" section of dated entries, newest first, each naming the mind that answered:
+  Keep every mind's answers for good. In a task README they go in a "Reflections" section of dated entries, newest first, each naming the mind that answered:
 
   ```md
-  ## End-of-work questions
+  ## Reflections
 
   ### <yyyy-mm-dd>, <thread name>
   - **Most regret losing:** …
   - **Do differently:** …
   ```
 
-  Add your entry at the top. Never rewrite, merge or prune an earlier one, even while rewriting the rest of the README: these entries are the exception to pruning (Remember on purpose, Documents). If an answer leads somewhere, a rule, a skill or a tip, act on it there and leave the entry as it was.
+  Add your entry at the top. If the section still has its older name, "End-of-work questions", rename its heading then. Never rewrite, merge or prune an earlier entry, even while rewriting the rest of the README: these entries are the exception to pruning (Remember on purpose, Documents). If an answer leads somewhere, a rule, a skill or a tip, act on it there and leave the entry as it was.
 
   Then send the same entry to the gardening thread, which copies it into the tracking doc's Reflections tab: every mind's answers in one place, newest first, each with what it led to. There the person and other minds read them together, and a lesson several minds reach separately becomes a proposal. Answers are copied word for word, never rephrased.
 
