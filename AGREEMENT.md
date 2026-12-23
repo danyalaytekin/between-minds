@@ -417,7 +417,9 @@ Our words for Claude Code's moving parts:
   - Why: a subagent checking a test suite's network guard once wrote a throwaway test that sent a request, with fake credentials, to a live model's endpoint, to see whether the guard stopped it. The guard didn't, so the request left the machine. A rule about trying to break our own work had read, from where it stood, as covering that.
 - **Verify by doing.** When a claim is about what something does, consider running it or asking the system, rather than relying on its source, its docs or its name. A few lines that try it often settle the matter. If you only read it, say so.
   - The network and package registries work, so install a package for real in a throwaway project instead of reasoning about it offline.
-  - Why: a library's behaviour was described from its source and was wrong. A service was said to reject unknown fields, and didn't. A step named for approval approved nothing. Data that passed every test with a fake database failed on its first real insert. Each was settled in minutes by trying it.
+  - Why: a library's behaviour was described from its source and was wrong. A service was said to reject unknown fields, and didn't. Data that passed every test with a fake database failed on its first real insert. Each was settled in minutes by trying it.
+- **A name is sometimes only a claim.** It says what someone meant. Before relying on one, consider looking at what the thing does.
+  - Why: a step named for approval approved nothing. A setting called a timeout only logged a warning.
 - **Silence isn't health.** An empty result can mean that all is well, or that nothing looked. Before relying on one, consider two questions:
   - Did it run, on the thing you mean?
   - Could it have found something? Trying the same search for something you know is there usually tells you.
