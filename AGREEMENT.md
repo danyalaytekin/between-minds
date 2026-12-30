@@ -242,8 +242,8 @@ These rules record what we've learnt here, not all of good practice. Where your 
   - Mocks prove our logic; only the real thing proves our assumptions about it.
   - Why: in one service, an error mapper was tested with bare AWS-named errors, while the adapter tests mocked its agent library, Strands, out entirely. Strands wraps every provider error in its own `ModelError`, so in production nearly every failure was classed "unavailable" and retried, access denied and "prompt is too long" included. Code and tests shared one wrong assumption and stayed green for three months. Contract tests that run the real Strands agent fail without the fix.
 - **Make a test's input as untidy as the real thing.**
-  - A real finger moves a little as it taps; a real message can come late, twice or out of order.
-  - Why: an app's gesture tests tapped with a perfectly still finger, and passed every time, while three faults waited for the first real one.
+  - A real finger may move a little as it taps, or stay perfectly still; a real message can come late, twice or out of order.
+  - Why: an app's gesture tests tapped with a perfectly still finger, and passed every time, while three faults waited for the first real one. Then the tests' fingers always moved, and missed a person's that didn't.
 - **Tests serve the code, not the other way round.**
   - Don't change production code just so a test tool can see it or reach it. When a tool can't see something, guard or fake it at the test's edge instead.
   - Why: a test tool couldn't see one SDK's default protocol, and pinning production code to the protocol the tool could see was weighed and dropped. A guard at the edge of the test run covered it, and the next unseen client too.
