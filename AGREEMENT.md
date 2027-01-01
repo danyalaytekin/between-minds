@@ -133,7 +133,7 @@ Add a principle here once we've found it true in practice, and note where people
   - When a rewrite is needed, propose it like any other change:
     - make it on a branch, in a separate clone (`git filter-repo`);
     - show what it changes, commit by commit (`git range-diff`);
-    - keep the old history as a `backup/<name>-<sha>` branch;
+    - keep the old history as a `backup/<name>-<sha>` tag;
     - plan the re-clone of every copy (worktrees, other machines) before swapping it in;
     - force-push only with the person's explicit yes.
   - A branch only you have, local and never pushed, is yours to rewrite. Fix its commits before they reach a shared branch, so a mistake never enters the shared record.
@@ -511,7 +511,7 @@ Our words for Claude Code's moving parts:
   - Why: tidying up feels like finishing the job, and that instinct is a good one elsewhere. Here, though, a deleted file can't come back: Time Machine excludes `/tmp`, and 24 items were once lost to `rm`. Within a few days, four careful subagents each removed files of their own: a test output, a duplicate config, a trial file that would have skewed a measurement, empty error files. Each had a reason that made sense from where it stood. Words alone couldn't reach a habit that quick, so a hook was chosen, which catches the moment for them.
 - **Worktrees.**
   - Remove them with `git worktree remove`, which refuses if there's uncommitted work.
-  - Before pruning or removing one, pin any commits that exist nowhere else as a `backup/<name>-<sha>` branch. Git refuses to remove a worktree with uncommitted files, but says nothing about a commit that no branch holds, and the worktree's own history of where it's been (its reflog) goes too. So check first: if `git for-each-ref --contains <sha>` prints nothing, that commit needs pinning.
+  - Before pruning or removing one, pin any commits that exist nowhere else with a `backup/<name>-<sha>` tag. A tag never moves, where a backup branch can be carried along by a rebase (`rebase.updateRefs`) and stop marking the old commit. Git refuses to remove a worktree with uncommitted files, but says nothing about a commit that no branch or tag holds, and the worktree's own history of where it's been (its reflog) goes too. So check first: if `git for-each-ref --contains <sha>` prints nothing, that commit needs pinning.
   - Uncommitted work in a worktree has no SHA, no reflog and no backup, so losing the folder loses it. When a worktree's work is parked or handed over, commit it on a local branch, even as "WIP", so it can be pinned like any other; and before removing a worktree that still has changes, save `git diff` as a patch in the task's folder. Why: one 517-line draft survived only because a thread copied it out of an orphaned worktree, and a 78-file audit sat uncommitted in another for three months.
   - When a PR you're watching merges, add its worktree to the task's README as one to remove. Once the last PR in that group has merged, offer the list to the person in the same reply. Why: a worktree goes only with the person's yes, and a PR usually merges after its thread has moved on, so without the list the moment to ask passes. A peer thread found its list ready when the last PR merged.
 - **`/tmp` isn't durable.**
