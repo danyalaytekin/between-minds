@@ -404,6 +404,7 @@ Our words for Claude Code's moving parts:
   - **Baseline:** what does main do today, and what exactly changes? *(the person: monthly against monthly)*
   - **Bad days:** what happens under load and at the limits? *(a colleague: throttling; worst-case timing)*
   - **Twice:** what happens if this is done twice in a row, or done and then undone? *(a reviewer: restoring something and then undoing it could lose newer words from another device)*
+  - **Clocks:** for each time I compare or write down, whose clock is it, and what does it mark? *(a reviewer: a page compared the server's time with a slow phone's, so someone who'd been invited never got the form to join)*
   - **The way back:** if this goes wrong, would we switch back to something? If so, what does it need to keep working? *(a fallback that a runbook still recommended weeks after its data had stopped)*
   - **Reasons:** do I know why each line I keep is there? *(a colleague: an environment variable nothing read)*
   - **Removals:** for each thing the change removes, reorders or stops calling, what else was it doing? *(a real run: a removed save that had also been prompting a sync engine to send what it held, which two reviews had passed)*
